@@ -7,3 +7,5 @@ allowBuilds:
   nx: true
   '@parcel/watcher': true
   sharp: false
+  unrs-resolver: false
+  '@nestjs/core': false

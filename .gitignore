@@ -170,3 +170,5 @@ out-tsc
 !.vscode/launch.json
 !.vscode/extensions.json
 .DS_Store
+vitest.config.*.timestamp*
+.vitest
