@@ -172,3 +172,6 @@ out-tsc
 .DS_Store
 vitest.config.*.timestamp*
 .vitest
+
+.claude/worktrees
+.claude/settings.local.json
