@@ -21,10 +21,10 @@ pnpm install
 
 ```bash
 # NestJS API
-pnpm nx g @nx/nest:app apps/<name>-api
+pnpm nx g @nx/nest:app apps/api-<name>
 
 # Next.js frontend
-pnpm nx g @nx/next:app apps/<name>-web
+pnpm nx g @nx/next:app apps/web-<name>
 
 # Shared TypeScript library
 pnpm nx g @nx/js:lib libs/<name>
