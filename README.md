@@ -1,4 +1,4 @@
-# pawfect-match
+# PawfectMatch
 
 This is the monorepo for the PawfectMatch platform, where dog owners match their dogs to meet up and to mate.
 
